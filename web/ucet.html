@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Môj účet — Autobazár</title>
+  <style>
+    body {
+      font-family: Inter, sans-serif;
+      background: #f5f7fb;
+      color: #0f172a;
+      margin: 0;
+    }
+    .wrap {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    }
+    h1 { font-size: 24px; margin-bottom: 20px; }
+    label { font-weight: 600; display: block; margin-top: 14px; }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    button {
+      margin-top: 20px;
+      background: #0ea5a4;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+    }
+    button:hover { background: #08928f; }
+    nav {
+      display: flex; gap: 10px; margin-bottom: 20px;
+    }
+    nav a {
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: #f0f4f8;
+      color: #0f172a;
+      font-weight: 600;
+    }
+    nav a:hover { background: #0ea5a4; color: white; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="index.html">Domov</a>
+      <a href="pridat-inzerat.html">Pridať inzerát</a>
+      <a href="ucet.html" style="background:#0ea5a4;color:white">Účet</a>
+    </nav>
+
+    <h1>Môj účet</h1>
+
+    <form action="ucet.php" method="post">
+      <label for="meno">Meno a priezvisko</label>
+      <input type="text" id="meno" name="meno" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="heslo">Heslo</label>
+      <input type="password" id="heslo" name="heslo" required>
+
+      <button type="submit">Uložiť zmeny</button>
+    </form>
+
+    <hr style="margin:24px 0;border:0;border-top:1px solid #e5e7eb" />
+
+    <form action="odhlasit.php" method="post">
+      <button type="submit" style="background:#ef4444">Odhlásiť sa</button>
+    </form>
+  </div>
+</body>
+</html>
